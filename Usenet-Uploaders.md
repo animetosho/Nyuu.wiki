@@ -8,7 +8,7 @@ I haven't been able to find a list or comparison of the various Usenet binary up
 | [NewsBin](http://newsbin.com/) | 6.72 | Active | Commercial | GUI | Yes? | Yes | No | No | No | No | Windows |
 | [Newsmangler](https://github.com/madcowfred/newsmangler) | 2012-12-03 | Unmaintained; updated forks exists | FOSS | CLI | Yes | [Fork](https://github.com/nicors57/newsmangler) | Yes | No | No | No | Python |
 | Newspost ([mirror](https://github.com/joehillen/newspost)) | 2.1.1 | Unmaintained | FOSS (GPL2) | CLI | [Fork](https://github.com/PietjeBell88/newspost) | No | No | No | No | PAR1 | C / Any |
-| [NewsUP](https://github.com/demanuel/NewsUP/) | 1.01 | Active | FOSS (GPL3) | CLI | Yes | Yes | Yes | Yes | rar | par2cmdline | Perl |
+| [NewsUP](https://github.com/demanuel/NewsUP/) | [commit 8659ae2](https://github.com/demanuel/NewsUP/commit/8659ae2ff8188036f5fe08716e7fac10c982df1d) | Active | FOSS (GPL3) | CLI | Yes | Yes | Yes | Yes | rar | par2cmdline | Perl |
 | [nntpPoster](https://github.com/boranblok/nntpPoster) | 0.9.1 | Active | FOSS | Daemon | Yes | Yes | Yes | No | rar | par2cmdline | .NET |
 | [Nyuu](https://github.com/animetosho/Nyuu) | 0.3.0 | Active | FOSS (PD) | CLI | Yes | Yes | Yes | Yes | No | No | Node.js |
 | [Sanguinews](https://github.com/tdobrovolskij/sanguinews) | 0.8.0 | Last commit on 2015-10-19 | FOSS (GPL2) | CLI | Yes | Yes | Yes | Yes | No | No | Ruby |
