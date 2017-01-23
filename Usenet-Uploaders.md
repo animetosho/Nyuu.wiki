@@ -1,0 +1,26 @@
+I haven't been able to find a list or comparison of the various Usenet binary uploaders/posters out there, so I've decided to make one. Please feel free to edit this page to improve it, amend mistakes, update information, etc.
+
+| Name  | Version | Development Status | License Type | UI Type | Multi Connections | SSL | NZB | Checking | Archiving | PAR Support | Platform / Runtime
+| ------------- |:-------------:| ----- | ---- |:---:|:---:|:---:|:---:|:---:|:---:|:---:| --- |
+| EasyUSENET Uploader | ? | Unmaintained | Free? | GUI | ? | ? | ? | ? | ? | ? | Windows |
+| [GoPostStuff](https://github.com/madcowfred/GoPostStuff/) | 0.2.0 | Unmaintained; [forks updated](https://github.com/madcowfred/GoPostStuff/network) | FOSS (MIT) | CLI | Yes | Yes | [Fork](https://www.reddit.com/r/usenet/comments/42ast3/release_gopoststuff_windows_now_with_nzb_creation/) | No | No | No | Go |
+| [JBinUp](http://www.jbinup.com/en/) | 0.90 | Unmaintained | Free | GUI | Yes | Yes | No | Yes | Custom Command | Custom Command | Java |
+| [NewsBin](http://newsbin.com/) | 6.72 | Active | Commercial | GUI | Yes? | Yes | No | No | No | No | Windows |
+| [Newsmangler](https://github.com/madcowfred/newsmangler) | 2012-12-03 | Unmaintained; updated forks exists | FOSS | CLI | Yes | [Fork](https://github.com/nicors57/newsmangler) | Yes | No | No | No | Python |
+| Newspost ([mirror](https://github.com/joehillen/newspost)) | 2.1.1 | Unmaintained | FOSS (GPL2) | CLI | [Fork](https://github.com/PietjeBell88/newspost) | No | No | No | No | PAR1 | C / Any |
+| [NewsUP](https://github.com/demanuel/NewsUP/) | 1.01 | Active | FOSS (GPL3) | CLI | Yes | Yes | Yes | Yes | rar | par2cmdline | Perl |
+| [nntpPoster](https://github.com/boranblok/nntpPoster) | 0.9.1 | Active | FOSS | Daemon | Yes | Yes | Yes | No | rar | par2cmdline | .NET |
+| [Nyuu](https://github.com/animetosho/Nyuu) | 0.3.0 | Active | FOSS (PD) | CLI | Yes | Yes | Yes | Yes | No | No | Node.js |
+| [Sanguinews](https://github.com/tdobrovolskij/sanguinews) | 0.8.0 | Last commit on 2015-10-19 | FOSS (GPL2) | CLI | Yes | Yes | Yes | Yes | No | No | Ruby |
+| [yEncBin Poster](http://members.home.nl/yencbin_poster/) [site dead]; [download](https://mega.co.nz/#!uFtHmRzZ!MmgH-n-TRzTraubpnTvsWTEseX03OpPeuQXLDYp9k3M) | 1.0.457 | Unmaintained | Free | GUI | Yes (max 25) | Yes | Yes | No | rar | par2cmdline | Windows |
+| [Yencee](https://sourceforge.net/projects/yencee/) | 0.17 | Unmaintained | FOSS (GPL2) | CLI | No | No | No | No | No | No | Perl |
+| [Ypost](https://sourceforge.net/projects/ypost/) | 0.20 | Unmaintained | FOSS (GPL2) | CLI | No | No | No | No | No | No | C / Any |
+
+## PowerPost Based
+
+| Name  | Version | Development Status | License Type | UI Type | Multi Connections | SSL | NZB | Checking | Archiving | PAR Support | Platform / Runtime
+| ------------- |:-------------:| ----- | ---- |:---:|:---:|:---:|:---:|:---:|:---:|:---:| --- |
+| CamelSystem PowerPost ([download](https://www.binaries4all.com/powerpost/pp24_en.zip)) | 2.4 | Unmaintained | Free | GUI | Yes (max 12) | No | Yes | No | No? | PAR2 | Windows |
+| PowerPost 2000 | 1.3 | Unmaintained | Free? | GUI | No | No | No | No | No | No | Windows |
+| [YEnc-Power-Post-A&A](http://powerpost.free.fr/) | 11b | Unmaintained | FOSS (GPL) | GUI | Yes (max 4; max 52 in "Threaded" fork) | No | In "Threaded" fork | No | No | PAR1/PAR2 | Windows |
+| Yenc PowerPost-GB12 | 12.2.7.0 | Unmaintained | Free? | GUI | Yes (max 12) | No | Yes | Yes? | No | PAR1/PAR2 | Windows |
