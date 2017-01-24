@@ -1,5 +1,16 @@
 I haven't been able to find a list or comparison of the various Usenet binary uploaders/posters out there, so I've decided to make one. Please feel free to edit this page to improve it, amend mistakes, update information, etc.
 
+Explanation of columns:
+
+* **Development Status**: whether the application is still actively maintained or not, based on my guess of activity
+* **License Type**: whether the application is commercial (pay to use), freely available, or freely available with source code (FOSS)
+* **Multi Connections**: whether the application supports uploading via multiple connections to speed up transfers
+* **SSL**: whether the application has built-in SSL support. Note that SSL support can be added to any application if a tunnel, such as stunnel, is used
+* **Checking**: whether the application supports checking for the existence of posts after they have been submitted to the server, as an additional measure to ensure completion
+* **Archiving**: whether the application supports automatically wrapping input files into an archive, such as RAR. Usually this is done by calling an external application. For applications that don't support this integration, archives can be prepared before uploading
+* **PAR Support**: whether the application integrates PAR file creation. For applications that don't bundle integration, PAR files can be prepared manually before upload
+* **Platform/Runtime**: what platform/OS the application can run under, and somewhat includes the language that the application was primarily written in. For applications which run on an interpreter, the OS will usually depend on what the interpreter can run on
+
 | Name  | Version | Development Status | License Type | UI Type | Multi Connections | SSL | NZB | Checking | Archiving | PAR Support | Platform / Runtime
 | ------------- |:-------------:| ----- | ---- |:---:|:---:|:---:|:---:|:---:|:---:|:---:| --- |
 | EasyUSENET Uploader | ? | Unmaintained | Free? | GUI | ? | ? | ? | ? | ? | ? | Windows |
@@ -24,3 +35,5 @@ I haven't been able to find a list or comparison of the various Usenet binary up
 | PowerPost 2000 | 1.3 | Unmaintained | Free? | GUI | No | No | No | No | No | No | Windows |
 | [YEnc-Power-Post-A&A](http://powerpost.free.fr/) | 11b | Unmaintained | FOSS (GPL) | GUI | Yes (max 4; max 52 in "Threaded" fork) | No | In "Threaded" fork | No | No | PAR1/PAR2 | Windows |
 | Yenc PowerPost-GB12 | 12.2.7.0 | Unmaintained | Free? | GUI | Yes (max 12) | No | Yes | Yes? | No | PAR1/PAR2 | Windows |
+
+[Here's a list](http://yenc-post.org/posting.htm) of some of the PowerPost variants.
