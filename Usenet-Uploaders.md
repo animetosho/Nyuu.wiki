@@ -16,7 +16,7 @@ Note that "Fork" indicates a feature which doesn't exist in the official version
 
 | Name  | Version | Development Status | License Type | UI Type | Multi Connections | SSL | NZB | Checking | Archiving | PAR Support | Platform / Runtime
 | ------------- |:-------------:| ----- | ---- |:---:|:---:|:---:|:---:|:---:|:---:|:---:| --- |
-| EasyUSENET Uploader | ? | Unmaintained | Free? | GUI | ? | ? | ? | ? | ? | ? | Windows |
+| EasyUSENET Uploader ([archive mirror](https://web.archive.org/web/*/http://abook.ws/files/EasyUsenetUploader_1.0.73.zip)) | 1.0.73 | Unmaintained | Free | GUI | Yes (max 25) | Yes | No | No | No | No | Windows |
 | [GoPostStuff](https://github.com/madcowfred/GoPostStuff/) | 0.2.0 | Unmaintained; [forks updated](https://github.com/madcowfred/GoPostStuff/network) | FOSS (MIT) | CLI | Yes | Yes | [Fork](https://www.reddit.com/r/usenet/comments/42ast3/release_gopoststuff_windows_now_with_nzb_creation/) | No | No | No | Go |
 | [JBinUp](http://www.jbinup.com/en/) | 0.90 | Unmaintained | Free | GUI | Yes | Yes | No | Yes | Custom Command | Custom Command | Java |
 | [NewsBin](http://newsbin.com/) | 6.72 | Active | Commercial | GUI | Yes? | Yes | No | No | No | No | Windows |
