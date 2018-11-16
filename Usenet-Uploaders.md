@@ -34,7 +34,7 @@ Note that "Fork" indicates a feature which doesn't exist in the official version
 
 | Name  | Version | Development Status | License Type | UI Type | Multi Connections | SSL | NZB | Checking | Archiving | PAR Support | Platform / Runtime
 | ------------- |:-------------:| ----- | ---- |:---:|:---:|:---:|:---:|:---:|:---:|:---:| --- |
-| CamelSystem PowerPost ([download](https://www.binaries4all.com/powerpost/pp24_en.zip)) | 2.4 | Unmaintained | Free | GUI | Yes (max 12) | No | Yes | No | No? | PAR2 | Windows |
+| CamelSystem PowerPost ([download](https://www.binaries4all.com/powerpost/pp24_en.zip), [source](http://androidhost.org/tnc2D6v)) | 2.4 | Unmaintained | FOSS (GPL) | GUI | Yes (max 12) | No | Yes | No | No? | PAR2 | Windows |
 | PowerPost 2000 | 1.3 | Unmaintained | Free? | GUI | No | No | No | No | No | No | Windows |
 | [YEnc-Power-Post-A&A](http://powerpost.free.fr/) | 11b | Unmaintained | FOSS (GPL) | GUI | Yes (max 4; max 52 in "Threaded" fork) | No | In "Threaded" fork | No | No | PAR1/PAR2 | Windows |
 | Yenc PowerPost-GB12 | 12.2.7.0 | Unmaintained | Free? | GUI | Yes (max 12) | No | Yes | Yes? | No | PAR1/PAR2 | Windows |
