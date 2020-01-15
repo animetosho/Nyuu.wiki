@@ -23,7 +23,7 @@ Note that "Fork" indicates a feature which doesn't exist in the official version
 | [Newsmangler](https://github.com/madcowfred/newsmangler) | 2012-12-03 | Unmaintained; updated forks exists | FOSS | CLI | Yes | [Fork](https://github.com/nicors57/newsmangler) | Yes | No | No | No | Python |
 | Newspost ([mirror](https://github.com/joehillen/newspost)) | 2.1.1 | Unmaintained | FOSS (GPL2) | CLI | [Fork](https://github.com/PietjeBell88/newspost) | No | No | No | No | PAR1 | C / Any |
 | [NewsUP](https://github.com/demanuel/NewsUP/) | [Latest master](https://github.com/demanuel/NewsUP/archive/master.zip) | Active | FOSS (GPL3) | CLI | Yes | Yes | Yes | Yes | Custom Command| Custom Command | Perl |
-| [ngPost](https://github.com/mbruel/ngPost) | 2.1 | Active | LGPL v3 | GUI+CLI | Yes (multi servers) | Yes | Yes | No | rar (external) | par2 included or external command | C++/QT |
+| [ngPost](https://github.com/mbruel/ngPost) | 2.1 | Active | LGPL v3 | GUI+CLI | Yes (multi servers) | Yes | Yes | No | rar (external) | par2 included or external command | C++11/Qt5 |
 | [nntpPoster](https://github.com/boranblok/nntpPoster) | 0.9.1 | Active | FOSS | Daemon | Yes | Yes | Yes | No | rar | par2cmdline | .NET/Mono |
 | [Nyuu](https://github.com/animetosho/Nyuu) | 0.3.0 | Active | FOSS (PD) | CLI | Yes | Yes | Yes | Yes | No | No | Node.js |
 | [Sanguinews](https://github.com/tdobrovolskij/sanguinews) | 0.8.0 | Last commit on 2015-10-19 | FOSS (GPL2) | CLI | Yes | Yes | Yes | Yes | No | No | Ruby |
