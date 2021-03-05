@@ -128,6 +128,8 @@ If such a downloader/indexer which has issues does exist however, it’s probabl
 
 Other than the obfuscation argument (see related point above), **I fail to understand how** (*particularly* since a lot of content already is in split RARs).
 
+It's been [pointed out](https://www.reddit.com/r/usenet/comments/ly2zmk/imagine_if_unpacking_wasnt_necessary_we_should/gpr6c5o/) that variance in RARing may help with articles to not be identified as being the same. I suspect that this is not likely an issue, but I have no evidence to suggest it either way. Regardless, if it's a concern, **randomizing the article size** likely serves the same purpose.
+
 ### Split RARs are standard amongst the scene
 
 The scene distributes primarily via FTP, not Usenet. Why try to be some half-assed ‘scene but not scene’ uploader?
@@ -139,6 +141,8 @@ If you’re thinking that there must be some good reason as to why they do it, t
 If that’s really what your source is, just do what everyone else (e.g. most torrent uploaders) does and **extract them**. If it helps convince you, the energy/time savings of only one person doing it, vs hundreds/thousands of downloaders, is worth it.
 
 Also, there’s no ‘purity points’ for keeping files as-is. (though if you *really* must, attach an SRR with the extracted content)
+
+Of course, this does impose some cost to the uploader, which I _personally_ think is worth it, but only the uploader can decide whether they're willing to go to the effort to extract for better accessibility amongst downloaders. It may also be possible for uploader applications to explore automatic unpacking with minimal cost.
 
 ### Splitting gets around [maximum Usenet file size](https://www.reddit.com/r/usenet/comments/3a4syo/eli5_why_are_uploads_rared_into_smaller_chunks/cs9cu7x/)
 
@@ -190,14 +194,27 @@ There seem to be many benefits of getting rid of the RAR/split step during uploa
 
 Unfortunately, there’s a lot of old tools and guides out there that still suggest using split RARs. Furthermore, there are a lot of folk that will be stuck to their own ways, and will likely be resistant to any change, even if it’s very beneficial to *themselves*. And that’s not mentioning the lack of enthusiasm for going against accepted practices in general. Due to how Usenet is, RARing during uploads is likely going to stay that way for quite a while. However, that’s no reason to at least question whether split RARs should remain mainstream, and consider improvement.
 
-Whilst downloaders have the most to gain from abandoning RAR, sadly, it’s all in the hands of uploaders. Fortunately, the bulk of Usenet uploads are done by a relative minority, so the practice can be impacted significantly if these folk can be convinced to change.
+Whilst downloaders have the most to gain from abandoning RAR, sadly, it’s all in the hands of uploaders (and sometimes indexers if they impose certain rules). Fortunately, the bulk of Usenet uploads are done by a relative minority, so the practice can be impacted significantly if these folk can be convinced to change.
 
-If you believe that there is much to gain from removing RARs from the picture, consider spreading the idea around, particularly towards uploaders, and hopefully convincing others to follow suit.
+If you believe that there is much to gain from removing RARs from the picture, consider spreading the idea around, particularly towards uploaders and indexer admins, and hopefully convincing others to follow suit.
 
 If you *are* an uploader, look to see what it would take to remove the RAR/split step from your upload process (which hopefully shouldn’t be more complex than deleting some lines from your script). If your script/tool doesn’t have that option, ask the developer to implement it, which should hopefully be an easy change for them.
 And if you’re convinced by my points here, perhaps actually experiment with uploading without RARing.
 
 Not convinced? Consider sharing this idea around anyway, as I think it’s worth discussing. Do also let me know of your reasonings though, so I can update this document.
+
+### Clarification for uploaders
+
+If you're interested in trying out the idea, but confused at the above, here's an alternative explanation:
+
+Most upload guides suggest you do the following to post files to Usenet:
+
+1. create a split RAR of the files you wish to post
+2. create a PAR2 over the files to be uploaded
+3. submit everything using an uploader
+
+Basically, I'm saying that the first step should be skipped, so you'd just start at step 2.  
+Some upload applications/scripts will actually automate all three steps for you, in which case, you'd have to find out how to skip the first step in that application.
 
 ## TLDR
 
@@ -207,3 +224,6 @@ There’s many benefits to getting rid of split RARs, and practically little rea
 
 People rarely use split RARs when creating torrents these days, and for good reason. The same should apply to Usenet.
 
+## Discussion
+
+[Reddit](https://www.reddit.com/r/usenet/comments/ly2zmk/imagine_if_unpacking_wasnt_necessary_we_should/)
