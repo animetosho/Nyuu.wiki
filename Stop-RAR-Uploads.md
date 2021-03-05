@@ -142,7 +142,9 @@ Also, there’s no ‘purity points’ for keeping files as-is. (though if you *
 
 ### Splitting gets around [maximum Usenet file size](https://www.reddit.com/r/usenet/comments/3a4syo/eli5_why_are_uploads_rared_into_smaller_chunks/cs9cu7x/)
 
-Huh?
+There is no such thing as a maximum file size on Usenet. I think this misconception stems from the fact that _articles_ have a size limit. Note that Usenet operates on _articles_, not files, so the article having a size limit doesn't impose any restrictions on the file.
+
+As an uploader, you shouldn't need to worry about article size limits, as your uploader should automatically deal with it for you.
 
 ### Do it [because *everyone* [else] does](https://www.reddit.com/r/usenet/comments/fxer93/proper_way_to_splitpar_for_uploading/fmtx1t1/)
 
