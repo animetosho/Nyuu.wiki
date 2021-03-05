@@ -39,19 +39,19 @@ So despite the benefits, why aren’t people seeking to take advantage of them, 
 
 ![Reality vs Myth](Stop-RAR-Uploads_images/myth.jpg)
 
-#### Splitting files makes uploading/downloading faster
+### Splitting files makes uploading/downloading faster
 
 **It actually makes it slower** (often significantly so), as there’s a pack step that needs to occur during upload, and an unpack step during download. But even if packing/unpacking was instant, there’s no reason to believe that splitting files speeds up uploading/downloading in any way whatsoever.
 The misconception seems to stem from the idea that multiple parts enables parallel downloading/uploading, where it otherwise wouldn’t. The reality is that Usenet/NNTP doesn’t care about files, as they’re broken down into articles, and articles can be transferred in parallel regardless of the file organisation. In other words, files already are split, without you needing to add a second level of splitting, which makes doing so rather pointless.
 
-#### Breaking files into parts improves PAR2 recoverability
+### Breaking files into parts improves PAR2 recoverability
 
 **If anything, it makes recoverability worse**, though the difference is typically insignificant. PAR2, which is often used to recover missing articles, doesn’t handle recovery by file, it does so by *block*. Thus, breaking your file into arbitrary sized parts doesn’t change the fact that PAR2 doesn’t really care that you’ve done so. As with the above misconception, introducing a second layer of splitting is rather pointless, since PAR2 already divvies your file up into blocks.
 It can actually make things worse, as archive headers/metadata add overhead, and PAR2 internally requires each file to be zero-padded to the next whole block size, which can *slightly* reduce the efficiency of PAR2.
 
 I suspect that this *may* have been a carry over assumption from PAR1, which operated on files instead of blocks. However, no-one should be using PAR1 in this day and age.
 
-#### It’s faster to repair one split part than a huge monolithic file
+### It’s faster to repair one split part than a huge monolithic file
 
 **Speed is about the same**. As mentioned above, PAR2 doesn’t really care that you’ve split the file into smaller pieces, because computation doesn’t operate on files.
 If you’re knowledgeable enough about how repair works, you might argue that there could be an I/O benefit with only needing to *write* repairs to a single, smaller part (than rewrite a big file). There’s actually truth to this, however any gains here are *more* than lost by the need to unsplit the file.
@@ -79,13 +79,13 @@ You can come up with other examples/scenarios if you wish, but in all cases, the
 
 There is one case where there *might* be a speed gain - if you create a PAR2 set for *each* split file. In other words, if a file is split into 10 parts, you’d be creating 10 *sets* of PAR2s (note that ‘sets’ are *not* volumes). This, however, doesn’t seem to be commonplace (and may not be widely supported) and hurts recoverability. If, however, the notion of speed over recoverability sounds attractive, you’re likely better off **just increasing the PAR2 block size and respectively reducing the recovery block count**.
 
-#### Splitting files allows you to grab only the parts (of a file) you need
+### Splitting files allows you to grab only the parts (of a file) you need
 
 **Splitting files can actually hinder this**. Usenet already splits files into pieces (articles), so a downloader could just pull select parts already. Articles are typically smaller than split RAR parts (~700KB vs several megabytes) so already provide more flexibility in that regard, however, the split RAR parts force you to start from a part boundary rather than any article.
 
 There’s also the question of why you’d only want *part* of a file. The only typical reason I can think of is if you want to preview a video without needing to download the whole thing - in such a case, it’s actually easier without RAR since you just need to pause the downloader (or not, if it doesn’t lock the file) and preview the video directly.
 
-#### Splitting files enables you to re-download only the corrupted parts
+### Splitting files enables you to re-download only the corrupted parts
 
 As with the above misconception, Usenet already breaks files into pieces (articles) that can be retried, so a second level of splitting doesn’t really help.
 
@@ -93,23 +93,23 @@ In particular, **yEnc has provision for this** by including an embedded checksum
 
 It perhaps may help if you’re using a downloader with poor recovery capabilities *and* you’re on a particularly bad connection - neither of which, hopefully, should be common these days.
 
-#### It’s [more efficient to allocate smaller files](https://www.reddit.com/r/usenet/comments/8ggur9/perfect_rarpar2_size/dybm2uq/)
+### It’s [more efficient to allocate smaller files](https://www.reddit.com/r/usenet/comments/8ggur9/perfect_rarpar2_size/dybm2uq/)
 
 **This is likely untrue**, and even *if* it was, it‘d still be less efficient *overall*. In regards to file allocation, behaviour will vary across OSes, file systems and downloaders, but modern file systems generally support [sparse files](https://en.wikipedia.org/wiki/Sparse_file), so, if anything, allocating a single large file should be faster than allocating multiple smaller files. Even if the file system doesn’t support sparse files, *and* your downloader insists on pre-allocating files, there’s no efficiency gain with using split files, as you’re just changing when the file allocation is performed (and paying a slight penalty for additional context switches and I/O requests).
 
 Furthermore, even *if none of the above was the case*, **you still have to allocate the complete file** during the unrar step, so any (non-existent) saving you’d get would be more than offset by the cost of the unrar operation.
 
-#### File systems like FAT32 can’t handle files larger than 4GB
+### File systems like FAT32 can’t handle files larger than 4GB
 
 Well yeah I suppose, but what are you planning to do with large files on a FAT32 volume? Keep them in pieces and never extract them?
 
 The only case where I can think this makes sense is if you have a download machine that downloads to a FAT32 disk, from where you intend to move the file to a different file system. But in 2021, you should probably consider ditching FAT32 altogether.
 
-#### I download to a seedbox and split files transfer faster over FTP
+### I download to a seedbox and split files transfer faster over FTP
 
 **Not if you use [segmented downloading](https://whatbox.ca/wiki/Multi-threaded_and_Segmented_FTP)**. Or just use HTTP and a multi-connection HTTP downloader (of which there are plenty out there). As a bonus, it’ll help with torrents and other downloads which aren’t split.
 
-#### Wrapping in RAR (or splitting files) helps with obfuscation
+### Wrapping in RAR (or splitting files) helps with obfuscation
 
 **Likely no, but _maybe_**. Obfuscation is a funny thing in that there’s no real standard - it’s just about doing weird and whacky things, so it’s a bit hard to reason about it.
 So in a way, RAR could obscure things. However, RAR is more or less widespread across Usenet, so really isn’t unusual for obfuscation purposes. At best, it could give you extra knobs to fiddle with, but I don’t really think they’re necessary considering that there’s plenty of other ways to do obfuscation.
@@ -118,41 +118,41 @@ An idea I’ve heard is that splitting files enables each file to be posted to a
 
 Note: I don’t consider *encryption* (using a password) to be obfuscation, though they do often achieve the same end goal. Whether you should be using encryption for uploads targeting public consumption is beyond the scope of this page, nonetheless, if you’re adamant that encryption is required, you ultimately have little choice but to wrap your upload in some form.
 
-#### Downloaders/Indexers can’t handle files not wrapped in RARs
+### Downloaders/Indexers can’t handle files not wrapped in RARs
 
 **I have not heard of such a case**. I’ve been uploading hundreds of terabytes of content over the years, with no splitting or RARs, and haven’t heard of any issues related to that.
 
 If such a downloader/indexer which has issues does exist however, it’s probably a good time for it to be updated.
 
-#### Split RARs help avoid DMCA takedowns
+### Split RARs help avoid DMCA takedowns
 
 Other than the obfuscation argument (see related point above), **I fail to understand how** (*particularly* since a lot of content already is in split RARs).
 
-#### Split RARs are standard amongst the scene
+### Split RARs are standard amongst the scene
 
 The scene distributes primarily via FTP, not Usenet. Why try to be some half-assed ‘scene but not scene’ uploader?
 
 If you’re thinking that there must be some good reason as to why they do it, there really isn’t, other than legacy and the lack of willingness to change technically unsound practices.
 
-#### The files I get are already split RARs
+### The files I get are already split RARs
 
 If that’s really what your source is, just do what everyone else (e.g. most torrent uploaders) does and **extract them**. If it helps convince you, the energy/time savings of only one person doing it, vs hundreds/thousands of downloaders, is worth it.
 
 Also, there’s no ‘purity points’ for keeping files as-is. (though if you *really* must, attach an SRR with the extracted content)
 
-#### Splitting gets around [maximum Usenet file size](https://www.reddit.com/r/usenet/comments/3a4syo/eli5_why_are_uploads_rared_into_smaller_chunks/cs9cu7x/)
+### Splitting gets around [maximum Usenet file size](https://www.reddit.com/r/usenet/comments/3a4syo/eli5_why_are_uploads_rared_into_smaller_chunks/cs9cu7x/)
 
 Huh?
 
-#### Do it [because *everyone* [else] does](https://www.reddit.com/r/usenet/comments/fxer93/proper_way_to_splitpar_for_uploading/fmtx1t1/)
+### Do it [because *everyone* [else] does](https://www.reddit.com/r/usenet/comments/fxer93/proper_way_to_splitpar_for_uploading/fmtx1t1/)
 
 ![The majority is always wrong](Stop-RAR-Uploads_images/doopposite.jpg)
 
-#### Noooooo, you can’t take my identity as a pirate away!
+### Noooooo, you can’t take my identity as a pirate away!
 
 Well... if you sail around in a ship with *no internet connection*, then “RAR” all you like.
 
-#### “If it works, don’t fix it!”
+### “If it works, don’t fix it!”
 
 How well is Windows 98 treating you?
 
