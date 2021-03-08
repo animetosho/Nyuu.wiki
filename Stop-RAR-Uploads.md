@@ -99,6 +99,12 @@ It perhaps may help if you’re using a downloader with poor recovery capabiliti
 
 Furthermore, even *if none of the above was the case*, **you still have to allocate the complete file** during the unrar step, so any (non-existent) saving you’d get would be more than offset by the cost of the unrar operation.
 
+### Downloaders write articles as separate files, which is faster to reconstruct (or needs less disk space) if it's in parts
+
+*If* a downloader operated this way, **splitting would just force two levels of reconstruction to occur**, which is obviously more costly than one level. Hence this misconception seems to be based off forgetting that the RAR parts themselves need to be extracted.
+
+In reality though, downloaders shouldn't be writing articles to separate files (it's possible they did so in the past, but [it's generally a bad idea](https://github.com/mbruel/ngPost/issues/102#issuecomment-792377761)), so the assumption here is simply untrue.
+
 ### File systems like FAT32 can’t handle files larger than 4GB
 
 Well yeah I suppose, but what are you planning to do with large files on a FAT32 volume? Keep them in pieces and never extract them?
