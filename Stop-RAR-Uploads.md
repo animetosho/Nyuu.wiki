@@ -62,9 +62,9 @@ That all sounds suspect? I’ll work it all out and list I/O usage for you. This
 | ------------------------ | ------------------------- | ---------------------------------------- |
 | Download file            | Write 1GB file            | Write 10x 100MB files                    |
 | PAR2 verify              | Read 1GB file             | Read 10x 100MB files                     |
-| PAR2 repair              | Write 1GB file            | Write 100MB part                         |
+| PAR2 repair              | Write 1GB file<br />Read 1GB | Write 100MB part<br />Read 100MB      |
 | RAR extract/unsplit      | -                         | Read 10x 100MB files<br />Write 1GB file |
-| **Total**                | Read: 1GB<br />Write: 2GB | Read: 2GB<br />Write: 2.1GB              |
+| **Total**                | Read: 2GB<br />Write: 2GB | Read: 2.1GB<br />Write: 2.1GB              |
 
 | Scenario: no error | 1GB file (unsplit)        | 10x 100MB parts                          |
 | ------------------ | ------------------------- | ---------------------------------------- |
@@ -75,7 +75,7 @@ That all sounds suspect? I’ll work it all out and list I/O usage for you. This
 
 <sup>\* Assumes downloader doesn’t do verification during download</sup>
 
-You can come up with other examples/scenarios if you wish, but in all cases, the **unsplit scenario is _always_ better**. (also, for typical Usenet corruption (due to lost articles), the PAR2 application could engage in in-place repairing, which would favour the unsplit scenario even more)
+You can come up with other examples/scenarios if you wish, but in all cases, the **unsplit scenario is _always_ better**. (also, for typical Usenet corruption (due to lost articles), the PAR2 application could engage in [in-place repairing](https://github.com/Yutaka-Sawada/MultiPar/issues/74), which would favour the unsplit scenario even more, plus the post-repair verification read pass can theoretically be skipped)
 
 There is one case where there *might* be a speed gain - if you create a PAR2 set for *each* split file. In other words, if a file is split into 10 parts, you’d be creating 10 *sets* of PAR2s (note that ‘sets’ are *not* volumes). This, however, doesn’t seem to be commonplace (and may not be widely supported) and hurts recoverability. If, however, the notion of speed over recoverability sounds attractive, you’re likely better off **just increasing the PAR2 block size and respectively reducing the recovery block count**.
 
