@@ -44,6 +44,11 @@ So despite the benefits, why aren’t people seeking to take advantage of them, 
 **It actually makes it slower** (often significantly so), as there’s a pack step that needs to occur during upload, and an unpack step during download. But even if packing/unpacking was instant, there’s no reason to believe that splitting files speeds up uploading/downloading in any way whatsoever.
 The misconception seems to stem from the idea that multiple parts enables parallel downloading/uploading, where it otherwise wouldn’t. The reality is that Usenet/NNTP doesn’t care about files, as they’re broken down into articles, and articles can be transferred in parallel regardless of the file organisation. In other words, files already are split, without you needing to add a second level of splitting, which makes doing so rather pointless.
 
+### Splitting reduces the likelihood of corruption during upload
+
+Splitting makes **no difference to the likelihood of corruption** during upload. Uploading 1GB means you're transferring 1GB, regardless of whether it's a single file or 10x 100MB parts.  
+Also keep in mind that your file is already broken into parts via articles, so a second level of splitting really does nothing.
+
 ### Breaking files into parts improves PAR2 recoverability
 
 **If anything, it makes recoverability worse**, though the difference is typically insignificant. PAR2, which is often used to recover missing articles, doesn’t handle recovery by file, it does so by *block*. Thus, breaking your file into arbitrary sized parts doesn’t change the fact that PAR2 doesn’t really care that you’ve done so. As with the above misconception, introducing a second layer of splitting is rather pointless, since PAR2 already divvies your file up into blocks.
@@ -104,6 +109,10 @@ Furthermore, even *if none of the above was the case*, **you still have to alloc
 *If* a downloader operated this way, **splitting would just force two levels of reconstruction to occur**, which is obviously more costly than one level. Hence this misconception seems to be based off forgetting that the RAR parts themselves need to be extracted.
 
 In reality though, downloaders shouldn't be writing articles to separate files (it's possible they did so in the past, but [it's generally a bad idea](https://github.com/mbruel/ngPost/issues/102#issuecomment-792377761)), so the assumption here is simply untrue.
+
+### PAR2 only works with RAR archives
+
+This is **false** - PAR2 doesn't care what type of file you're building a recovery set for.
 
 ### File systems like FAT32 can’t handle files larger than 4GB
 
