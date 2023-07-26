@@ -114,6 +114,10 @@ In reality though, downloaders shouldn't be writing articles to separate files (
 
 This is **false** - PAR2 doesn't care what type of file you're building a recovery set for.
 
+### RAR has a built-in checksum, so it's more likely to detect errors
+
+Usenet binaries **already have multiple checksums**. yEnc includes a CRC32 checksum, which is verified during download. PAR2 also contains multiple checksums, which a number of downloaders verify as well. The checksum that RAR includes pretty much has no value in the context of Usenet.
+
 ### File systems like FAT32 can’t handle files larger than 4GB
 
 Well yeah I suppose, but what are you planning to do with large files on a FAT32 volume? Keep them in pieces and never extract them?
