@@ -24,8 +24,10 @@ Note that "Fork" indicates a feature which doesn't exist in the official version
 | Newspost ([mirror](https://github.com/PietjeBell88/newspost)) | 2.1.1 | Unmaintained | FOSS (GPL2) | CLI | [Fork](https://github.com/PietjeBell88/newspost) | No | No | No | No | PAR1 | C / Any |
 | [NewsUP](https://github.com/demanuel/NewsUP/) | 2020-08-20 | Stalled | FOSS (GPL3) | CLI | Yes | Yes | Yes | Yes | Custom Command| Custom Command | Perl |
 | [ngPost](https://github.com/mbruel/ngPost) | 4.16 | Active | LGPL v3 | GUI + CLI (+folder monitoring) | Yes (multi servers) | Yes | Yes | No | Custom Command | Custom Command | C++11/Qt5 |
-| [nntpPoster](https://github.com/boranblok/nntpPoster) | 0.12.4 | Active | FOSS | Daemon | Yes | Yes | Yes | No | rar | par2cmdline | .NET/Mono |
-| [Nyuu](https://github.com/animetosho/Nyuu) | 0.4.1 | Active | FOSS (PD) | CLI | Yes | Yes | Yes | Yes | No | No | Node.js |
+| [NxG Upper](https://github.com/Tensai75/nxg-upper) | beta7 | Active | MIT | CLI | Yes | Yes | Yes | Yes | rar | par2cmdline/ParPar | Go |
+| [nntpPoster](https://github.com/boranblok/nntpPoster) | 0.12.4 | Stalled | FOSS | Daemon | Yes | Yes | Yes | No | rar | par2cmdline | .NET/Mono |
+| [Nyuu](https://github.com/animetosho/Nyuu) | 0.4.2 | Active | FOSS (PD) | CLI | Yes | Yes | Yes | Yes | No | No | Node.js |
+| [Postie](https://github.com/javi11/postie) | 0.0.25 | Active | MIT | Daemon/WebUI | Yes | Yes | Yes | Yes | No | par2cmdline/ParPar | Go |
 | [Sanguinews](https://github.com/tdobrovolskij/sanguinews) | 0.8.0 | Last commit on 2015-10-19 | FOSS (GPL2) | CLI | Yes | Yes | Yes | Yes | No | No | Ruby |
 | [yEncBin Poster](http://members.home.nl/yencbin_poster/) [site dead]; [download](https://mega.co.nz/#!uFtHmRzZ!MmgH-n-TRzTraubpnTvsWTEseX03OpPeuQXLDYp9k3M) | 1.0.457 | Unmaintained | Free | GUI | Yes (max 25) | Yes | Yes | No | rar | par2cmdline | Windows |
 | [Yencee](https://sourceforge.net/projects/yencee/) | 0.17 | Unmaintained | FOSS (GPL2) | CLI | No | No | No | No | No | No | Perl |
